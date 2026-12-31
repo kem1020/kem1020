@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm kem1020 👋
 
-<!--
-**kem1020/kem1020** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> AI 爱好者，喜欢创意智能体、自动化程序，喜欢深度学习研究。
 
-Here are some ideas to get you started:
+## 关于我
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 当前方向：创意智能体 / 自动化工作流 / 深度学习研究
+- 🛠 喜欢做：把重复流程自动化，把想法做成可运行的小项目
+- 🌱 正在学习：LLM Agent、多智能体协作、工具调用、自动化脚本
+- 💬 可以聊：AI Agent、自动化程序、深度学习实验、开源工具
+- 📫 联系我：18952553@qq.com 
+
+## 兴趣与方向
+
+- **创意智能体**：自主规划、工具调用、多智能体协作
+- **自动化程序**：个人效率工具、工作流自动化、脚本与集成
+- **深度学习**：健康养生、持续发展，如模型实验、论文复现、调优与评测
+- **开源分享**：项目原型、实验笔记、可复现配置
+
+## 项目偏好
+
+我更喜欢做小而完整的项目：
+
+1. 能解决一个具体问题
+2. 能跑起来、能演示、能复用
+3. 持续迭代，而不是浅尝辄止
+
+## 当前状态
+
+```text
+Learning by building.
+Researching by experimenting.
+Sharing by open-sourcing.
+```
+
+## 一句话
+
+> 用智能体和自动化把想法做成可运行的东西，并持续深入。
