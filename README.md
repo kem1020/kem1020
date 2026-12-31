@@ -1,36 +1,28 @@
-# AI 爱好者，喜欢创意智能体、自动化程序，喜欢深度学习研究。
+# AI Enthusiast   Creative agents
 
-## 关于我
+## About
 
-- 🔭 当前方向：创意智能体 / 自动化工作流 / 深度学习研究
-- 🛠 喜欢做：把重复流程自动化，把想法做成可运行的小项目
-- 🌱 正在学习：LLM Agent、多智能体协作、工具调用、自动化脚本
-- 💬 可以聊：AI Agent、自动化程序、深度学习实验、开源工具
-- 📫 联系我：18952553@qq.com 
+- Focus: creative agents / automation workflows / deep learning
+- Build: automate repetitive workflows; turn ideas into runnable small projects
+- Learning: LLM agents, multi-agent collaboration, tool calling, automation scripts
+- Chat: AI agents, automation, DL experiments, open-source tools
+- Contact: 18952553@qq.com
 
-## 兴趣与方向
+## Interests
 
-- **创意智能体**：自主规划、工具调用、多智能体协作
-- **自动化程序**：个人效率工具、工作流自动化、脚本与集成
-- **深度学习**：健康养生、持续发展，如模型实验、论文复现、调优与评测
-- **开源分享**：项目原型、实验笔记、可复现配置
+- **Creative agents**: planning, tool use, multi-agent collaboration
+- **Automation**: personal productivity, workflows, scripts, integrations
+- **Deep learning**: health & wellness, sustainable development; model experiments, paper reproduction, tuning, evaluation
+- **Open source**: prototypes, experiment notes, reproducible configs
 
-## 项目偏好
+## Project Style
 
-我更喜欢做小而完整的项目：
+Small, complete projects:
 
-1. 能解决一个具体问题
-2. 能跑起来、能演示、能复用
-3. 持续迭代，而不是浅尝辄止
+1. Solve a concrete problem
+2. Runnable, demoable, reusable
+3. Iterate deeply, not superficially
 
-## 当前状态
+## One-liner
 
-```text
-Learning by building.
-Researching by experimenting.
-Sharing by open-sourcing.
-```
-
-## 一句话
-
-> 用智能体和自动化把想法做成可运行的东西，并持续深入。
+> Turn ideas into runnable things with agents and automation—and go deep.
